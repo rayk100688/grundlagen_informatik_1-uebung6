@@ -23,18 +23,33 @@ def multipledreiecke_v3 (hoehe):
     zeile=""
     while i<=hoehe:
         j=1
-        k=1
         mitte1=""
-        while j<=i:
-            mitte1=mitte1+f"{j}"
-            k=j
-            j=j+1
         mitte2=""
-        j=1
-        while k>i-2:
-            mitte2=mitte2+f"{j}"
+        while j<=i:
+            mitte1=mitte1+f" {j}"
             j=j+1
-            k=k-1
+        j=j-1
+        while j>1:
+            j=j-1
+            mitte2=mitte2+f" {j}"
+        zeile="  "*(hoehe-i)+mitte1+mitte2
+        print (zeile)
+        i=i+1
+def multipledreiecke_v4 (hoehe):
+    i=1
+    j=1
+    zeile=""
+    while i<=hoehe:
+        j=i
+        mitte1=""
+        mitte2=""
+        while j>=1:
+            mitte1=mitte1+f"{j}"
+            j=j-1
+        j=j+1
+        while j<=(i-1):
+            j=j+1
+            mitte2=mitte2+f"{j}"
         zeile=" "*(hoehe-i)+mitte1+mitte2
         print (zeile)
         i=i+1
