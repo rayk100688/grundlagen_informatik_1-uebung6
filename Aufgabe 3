@@ -1,0 +1,22 @@
+#Aufgabe 3
+#Hausaufgabe --> nutze nur eine Schleife / erledigt :)
+import time
+def thefinalcountdown (minuten,sekunden):
+    while minuten >= 0:
+        while sekunden >= 0:
+            print(f"{minuten:02d}:{sekunden:02d}")
+            print ("\a",end="")#Systemsound "beep"
+            time.sleep(1)
+            sekunden = sekunden-1
+        if minuten>0:
+            sekunden=59
+        minuten=minuten-1
+    print("FrohesNeues!")
+def thefinalcountdown_eineschleife (minuten,sekunden):
+    j=sekunden+minuten*60
+    while j >= 0:
+        print(f"{j//60}:{j%60}")
+        print ("\a",end="")#Systemsound "beep"
+        time.sleep(1)
+        j=j-1
+    print("FrohesNeues!")
