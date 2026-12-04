@@ -1,0 +1,19 @@
+#Aufgabe 4
+def saegezahn (zaehnezahl,zahnhoehe):
+    i=1
+    while i<=zahnhoehe:
+        j=1
+        while j<=zaehnezahl:
+            print(" "*(zahnhoehe-i)+"/"+" "*(i-1)+"|",end="")
+            j=j+1
+        print ()
+        i=i+1
+def saegezahn_modulo (zaehnezahl,zahnhoehe):
+    i=1
+    while i<=zahnhoehe:
+        j=1
+        while j<=zaehnezahl:
+            print(" "*(zahnhoehe-i)+f"{i%j}"+" "*(i-1)+"|",end="")
+            j=j+1
+        print ()
+        i=i+1
